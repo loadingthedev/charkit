@@ -1,0 +1,30 @@
+{
+ "name": "kid-long-hair",
+ "height": 1.25,
+ "proportions": "kid",
+ "palette": {
+  "skin": "#efc4a6",
+  "hair": "#a8452f",
+  "top": "#c9d2d8",
+  "bottom": "#b0553f",
+  "shoe": "#8f8a82",
+  "sole": "#e6dfd2",
+  "accent": "#6f9c93"
+ },
+ "head": {
+  "shape": "round"
+ },
+ "hair": {
+  "style": "long",
+  "fringe": "choppy"
+ },
+ "top": {
+  "type": "tee"
+ },
+ "bottom": {
+  "type": "skirt"
+ },
+ "shoes": {
+  "type": "sneaker"
+ }
+}

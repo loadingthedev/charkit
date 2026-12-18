@@ -1,0 +1,36 @@
+{
+ "name": "chibi-spiky-cap",
+ "height": 1,
+ "proportions": "chibi",
+ "palette": {
+  "skin": "#efc4a6",
+  "hair": "#d9a441",
+  "top": "#5f8fb0",
+  "bottom": "#43505f",
+  "shoe": "#8f8a82",
+  "sole": "#e6dfd2",
+  "accent": "#c9553f"
+ },
+ "head": {
+  "shape": "round",
+  "face": {
+   "mouth": "open",
+   "brows": "raised",
+   "eyeSize": 1.15
+  },
+  "style": "toon"
+ },
+ "hair": {
+  "style": "spiky"
+ },
+ "top": {
+  "type": "tee"
+ },
+ "bottom": {
+  "type": "shorts"
+ },
+ "shoes": {
+  "type": "sneaker"
+ },
+ "hat": null
+}

@@ -1,0 +1,37 @@
+{
+ "name": "okafor",
+ "height": 1.74,
+ "proportions": "adult",
+ "palette": {
+  "skin": "#6b4430",
+  "hair": "#a39d96",
+  "top": "#a4552f",
+  "bottom": "#3a3d46",
+  "shoe": "#5e4636",
+  "sole": "#2f2926",
+  "accent": "#5f8f8c",
+  "button": "#d8c9a8",
+  "brow": "#4a4038"
+ },
+ "head": {
+  "shape": "oval",
+  "face": {
+   "mouth": "flat",
+   "brows": "sad",
+   "blush": false
+  }
+ },
+ "hair": {
+  "style": "balding"
+ },
+ "top": {
+  "type": "jumper",
+  "buttons": true
+ },
+ "bottom": {
+  "type": "trousers"
+ },
+ "shoes": {
+  "type": "boot"
+ }
+}

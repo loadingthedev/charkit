@@ -1,0 +1,7 @@
+node_modules/
+out/
+clips/
+*.glb
+*.jpg
+*.png
+.DS_Store

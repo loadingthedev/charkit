@@ -1,0 +1,34 @@
+{
+ "name": "adult-side-jumper",
+ "height": 1.75,
+ "proportions": "adult",
+ "palette": {
+  "skin": "#e2b08a",
+  "hair": "#7a5a3a",
+  "top": "#5f7f8f",
+  "bottom": "#3a3a40",
+  "shoe": "#4a3a30",
+  "sole": "#2e2622",
+  "accent": "#6f9c93"
+ },
+ "head": {
+  "shape": "square",
+  "face": {
+   "mouth": "smile",
+   "brows": "soft",
+   "blush": false
+  }
+ },
+ "hair": {
+  "style": "side"
+ },
+ "top": {
+  "type": "jumper"
+ },
+ "bottom": {
+  "type": "trousers"
+ },
+ "shoes": {
+  "type": "boot"
+ }
+}

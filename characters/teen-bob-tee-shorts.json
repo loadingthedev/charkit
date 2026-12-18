@@ -1,0 +1,35 @@
+{
+ "name": "teen-bob-tee-shorts",
+ "height": 1.6,
+ "proportions": "teen",
+ "palette": {
+  "skin": "#c98f6b",
+  "hair": "#1f1b1a",
+  "top": "#d96f5a",
+  "bottom": "#5f6b4a",
+  "shoe": "#8f8a82",
+  "sole": "#e6dfd2",
+  "accent": "#6f9c93"
+ },
+ "head": {
+  "shape": "oval",
+  "face": {
+   "mouth": "flat",
+   "brows": "angry"
+  }
+ },
+ "hair": {
+  "style": "bob",
+  "fringe": "straight"
+ },
+ "top": {
+  "type": "tee",
+  "stripe": true
+ },
+ "bottom": {
+  "type": "shorts"
+ },
+ "shoes": {
+  "type": "sneaker"
+ }
+}

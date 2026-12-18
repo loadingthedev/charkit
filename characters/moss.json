@@ -1,0 +1,11 @@
+{
+  "name": "moss",
+  "kind": "creature",
+  "height": 1.05,
+  "palette": { "fur": ["#8da483", "#869c7c", "#94ab8a"], "furLow": ["#7f9576", "#788d6e", "#86a07d"], "under": "#4f634a", "skin": "#ebdfc4", "horn": "#7a6a52", "iris": "#d9992e", "belly": null },
+  "body": { "belly": 1.0, "furLength": 1.1, "furWidth": 1.0 },
+  "face": { "mouth": "flat", "teeth": 1, "eyeSize": 1.2 },
+  "horns": "stub",
+  "ears": true,
+  "tail": false
+}

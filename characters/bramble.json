@@ -1,0 +1,34 @@
+{
+ "name": "bramble",
+ "kind": "creature",
+ "height": 1.9,
+ "palette": {
+  "fur": [
+   "#c98b52",
+   "#c08349",
+   "#d0955b"
+  ],
+  "furLow": [
+   "#b97c48",
+   "#ad7242",
+   "#c08349"
+  ],
+  "under": "#8a5a36",
+  "skin": "#e8c79a",
+  "horn": "#5b4a3d",
+  "iris": "#9ad1c4",
+  "belly": null,
+  "drift": "#b8734a"
+ },
+ "body": {
+  "belly": 1.0,
+  "furLength": 1.0,
+  "furWidth": 1.0
+ },
+ "face": {
+  "mouth": "grin",
+  "teeth": 2
+ },
+ "horns": "curved",
+ "tail": true
+}

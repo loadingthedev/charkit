@@ -1,0 +1,34 @@
+{
+ "name": "adult-bun-coat-skirt",
+ "height": 1.68,
+ "proportions": "adult",
+ "palette": {
+  "skin": "#f1cdb4",
+  "hair": "#b0783e",
+  "top": "#8a5f7a",
+  "bottom": "#d8c8a8",
+  "shoe": "#8f8a82",
+  "sole": "#e6dfd2",
+  "accent": "#6f9c93"
+ },
+ "head": {
+  "shape": "oval",
+  "face": {
+   "mouth": "smile",
+   "brows": "raised"
+  }
+ },
+ "hair": {
+  "style": "bun"
+ },
+ "top": {
+  "type": "jumper",
+  "buttons": true
+ },
+ "bottom": {
+  "type": "skirt"
+ },
+ "shoes": {
+  "type": "boot"
+ }
+}

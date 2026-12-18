@@ -1,0 +1,36 @@
+{
+ "name": "kid-cap-ponytail",
+ "height": 1.25,
+ "proportions": "kid",
+ "palette": {
+  "skin": "#8f5f45",
+  "hair": "#241c1a",
+  "top": "#7fae8a",
+  "bottom": "#6a5a7a",
+  "shoe": "#8f8a82",
+  "sole": "#e6dfd2",
+  "accent": "#d9a441"
+ },
+ "head": {
+  "shape": "round",
+  "face": {
+   "mouth": "grin",
+   "brows": "soft"
+  }
+ },
+ "hair": {
+  "style": "ponytail"
+ },
+ "top": {
+  "type": "jumper"
+ },
+ "bottom": {
+  "type": "trousers"
+ },
+ "shoes": {
+  "type": "sneaker"
+ },
+ "hat": {
+  "type": "cap"
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pip",
+  "height": 1.25,
+  "proportions": "kid",
+  "palette": { "skin": "#f0c9a8", "hair": "#6b4a36", "top": "#e3b94f", "bottom": "#4f8f8a", "shoe": "#a8644c", "sole": "#5e3d30", "accent": "#e07a52", "lace": "#e9d9b8", "button": "#b8862f" },
+  "head": { "shape": "round", "face": { "mouth": "grin", "brows": "raised" } },
+  "hair": { "style": "short", "fringe": "choppy" },
+  "hat": { "type": "beanie", "color": "accent" },
+  "top": { "type": "coat" },
+  "bottom": { "type": "trousers" },
+  "shoes": { "type": "boot" },
+  "extras": [{ "type": "backpack", "color": "#7fa06a" }]
+}

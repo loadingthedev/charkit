@@ -1,0 +1,12 @@
+{
+  "name": "rosa",
+  "height": 1.22,
+  "proportions": "kid",
+  "palette": { "skin": "#efc4a6", "hair": "#3b3533", "top": "#e9b06a", "bottom": "#43505f", "shoe": "#8f8a82", "sole": "#e6dfd2", "accent": "#6f9c93" },
+  "head": { "shape": "round", "face": { "mouth": "smile", "brows": "soft" } },
+  "hair": { "style": "pigtails", "fringe": "choppy" },
+  "top": { "type": "hoodie" },
+  "bottom": { "type": "trousers" },
+  "shoes": { "type": "sneaker" },
+  "extras": [{ "type": "backpack" }]
+}
